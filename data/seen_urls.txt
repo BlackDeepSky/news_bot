@@ -1275,3 +1275,4 @@ https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-off
 https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss
 https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
 https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/
+https://habr.com/ru/articles/1114726/?utm_campaign=1114726&utm_source=habrahabr&utm_medium=rss
