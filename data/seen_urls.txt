@@ -1274,3 +1274,4 @@ https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-cou
 https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss
 https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss
 https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
+https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/
