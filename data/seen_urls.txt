@@ -1285,3 +1285,4 @@ https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-st
 https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss
 https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss
 https://www.sciencedaily.com/releases/2026/12/261202040211.htm
+https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html
