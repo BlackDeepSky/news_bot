@@ -1286,3 +1286,4 @@ https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first
 https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss
 https://www.sciencedaily.com/releases/2026/12/261202040211.htm
 https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html
+https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
