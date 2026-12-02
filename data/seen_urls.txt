@@ -1276,3 +1276,11 @@ https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fig
 https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
 https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/
 https://habr.com/ru/articles/1114726/?utm_campaign=1114726&utm_source=habrahabr&utm_medium=rss
+https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss
+https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss
+https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-students-nationwide-strike-021226?traffic_source=rss
+https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss
+https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss
