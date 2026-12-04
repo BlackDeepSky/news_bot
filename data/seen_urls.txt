@@ -1310,3 +1310,4 @@ https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-
 https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss
 https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss
 https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss
+https://openai.com/index/how-we-measure-alignment
