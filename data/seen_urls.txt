@@ -1324,3 +1324,4 @@ https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-resc
 https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss
 https://habr.com/ru/articles/1116242/?utm_campaign=1116242&utm_source=habrahabr&utm_medium=rss
 https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+https://therecord.media/american-bar-extended-website-outage-ai-attacks
