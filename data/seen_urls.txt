@@ -1354,3 +1354,4 @@ https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-la
 https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss
 https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss
 https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/
+https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/
