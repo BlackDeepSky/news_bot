@@ -1368,3 +1368,4 @@ https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-to
 https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss
 https://openai.com/index/vulnerability-response-with-ai
 https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+https://habr.com/ru/companies/F6/articles/1118048/?utm_campaign=1118048&utm_source=habrahabr&utm_medium=rss
