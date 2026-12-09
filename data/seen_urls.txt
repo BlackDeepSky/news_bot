@@ -1366,3 +1366,4 @@ https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of
 https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss
 https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss
 https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss
+https://openai.com/index/vulnerability-response-with-ai
