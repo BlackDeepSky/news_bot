@@ -1446,3 +1446,4 @@ https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-ha
 https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss
 https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss
 https://habr.com/ru/companies/bastion/articles/1117112/?utm_campaign=1117112&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
