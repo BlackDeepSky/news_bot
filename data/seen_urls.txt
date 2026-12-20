@@ -1489,3 +1489,4 @@ https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-hom
 https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss
 https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss
 https://openai.com/index/human-oversight-of-ai-research
+https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
