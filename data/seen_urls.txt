@@ -1515,3 +1515,4 @@ https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hat
 https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss
 https://openai.com/index/voyager
 https://therecord.media/russia-pharmacies-cyberattack-outage
+https://habr.com/ru/articles/1123806/?utm_campaign=1123806&utm_source=habrahabr&utm_medium=rss
