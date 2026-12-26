@@ -1553,3 +1553,11 @@ https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-flo
 https://habr.com/ru/companies/usergate/articles/1125014/?utm_campaign=1125014&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
 https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss
+https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss
+https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss
+https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss
+https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss
+https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss
