@@ -1588,3 +1588,10 @@ https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-
 https://habr.com/ru/articles/1126060/?utm_campaign=1126060&utm_source=habrahabr&utm_medium=rss
 https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
 https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss
+https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism
+https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport
+https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss
+https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss
+https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss
+https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss
