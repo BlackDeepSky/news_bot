@@ -1619,3 +1619,4 @@ https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-r
 https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss
 https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades
 https://habr.com/ru/articles/1127318/?utm_campaign=1127318&utm_source=habrahabr&utm_medium=rss
+https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
