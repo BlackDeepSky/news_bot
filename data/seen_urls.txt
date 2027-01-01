@@ -1632,3 +1632,4 @@ https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communi
 https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss
 https://openai.com/index/surprising-agent-behavior-in-eim1
 https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/
+https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom
